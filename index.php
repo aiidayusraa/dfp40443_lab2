@@ -19,7 +19,12 @@ $workshops = getWorkshops();
         <div class="table-responsive">
             <table class="table table-bordered">
                 <thead>
-                    <tr><th>Kod</th><th>Nama Bengkel</th><th>Jam</th><th>Yuran</th></tr>
+                    <tr>
+                        <th>Kod</th>
+                        <th>Nama Bengkel</th>
+                        <th>Jam</th>
+                        <th>Yuran</th>
+                    </tr>
                 </thead>
                 <tbody>
                     <?php foreach ($workshops as $w): ?>
@@ -33,7 +38,7 @@ $workshops = getWorkshops();
                 </tbody>
             </table>
         </div>
+        <p class="fw-bold mt-3">Jumlah Yuran: <?= formatRinggit(totalFee($workshops)) ?></p>
     </main>
 </body>
 </html>
-
